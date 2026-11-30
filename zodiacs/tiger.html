@@ -41,27 +41,36 @@
     @media(max-width:768px){.nav-links{gap:1.2rem;flex-wrap:wrap}.detail-content{padding:2rem}}
   </style>
   <link rel="stylesheet" href="/css/nav.css">
+  <link rel="stylesheet" href="/css/brand.css">
 </head>
 <body>
 <header class="navbar">
   <div class="container">
-    <a href="/" class="logo"><img src="../images/logo.png" alt="LuckyXiao" class="logo-img" onerror="this.style.display='none'"><span class="logo-text">✦ LuckyXiao</span></a>
+    <a href="/" class="logo"><img src="../images/logo.png" alt="LuckyXiao" class="logo-img" onerror="this.style.display='none'"><span class="logo-text">LuckyXiao</span></a>
     <div class="nav-right">
-      <nav class="nav-links"><a href="/">Home</a><a href="../zodiacs.html">Zodiacs</a><a href="../merch.html">Merch</a><a href="../about.html">About</a><a href="../contact.html">Contact</a></nav>
-      <div class="lang-switcher"><a href="../zh/zodiacs/tiger.html" class="lang-btn">中</a><span class="lang-divider">|</span><a href="tiger.html" class="lang-btn active">EN</a></div>
+      <nav class="nav-links" aria-label="Main navigation"><a href="/">Home</a><a href="../zodiacs.html">Zodiacs</a><a href="../merch.html">Merch</a><a href="../about.html">About</a><a href="../contact.html">Contact</a></nav>
+      <div class="lang-switcher"><a href="../zh/zodiacs/tiger.html" class="lang-btn">中</a><span class="lang-divider">|</span><a href="tiger.html" class="lang-btn active" aria-current="page">EN</a></div>
     </div>
   </div>
 </header>
 <main>
   <section class="detail-page">
     <div class="container">
-      <div class="detail-content">
-        <div class="big-icon"><img src="../images/zodiacs/zodiac-tiger.png" alt="Tiger"></div>
-        <h1>Tiger <span>TIGER</span></h1>
-        <p class="detail-desc">Brave & Fearless · Kingly</p>
-        <p class="detail-personality">Brave and fearless, strong leadership, loves challenges.</p>
-        <div class="detail-section"><h2>Zodiac Years</h2><p>1926, 1938, 1950, 1962, 1974, 1986, 1998, 2010, 2022, 2034</p></div>
-        <div class="detail-section"><h2>Gift Ideas</h2><p>Tiger zodiac blind box, Tiger T-shirt, Tiger plush doll — perfect for Chinese New Year and birthdays.</p></div>
+      <div class="detail-content character-detail">
+        <header class="character-heading">
+          <h1>Tiger <span>TIGER</span></h1>
+          <p class="detail-desc">Brave & Fearless · Kingly</p>
+        </header>
+        <figure class="character-stage">
+          <img width="500" height="500" src="../images/zodiacs/zodiac-tiger.png" alt="Tiger">
+          <figcaption>3D character</figcaption>
+        </figure>
+        <div class="character-profile">
+          <p class="detail-personality">Brave and fearless, strong leadership, loves challenges.</p>
+          <div class="detail-section"><h2>Zodiac Years</h2><p>1926, 1938, 1950, 1962, 1974, 1986, 1998, 2010, 2022, 2034</p></div>
+          <div class="detail-section"><h2>Gift Ideas</h2><p>Tiger zodiac blind box, Tiger T-shirt, Tiger plush doll — perfect for Chinese New Year and birthdays.</p></div>
+          <figure class="character-original"><img src="/images/zodiacs/2d/tiger.jpg" width="296" height="296" alt=""><figcaption>Original 2D artwork</figcaption></figure>
+        </div>
       </div>
       <div class="back-link"><a href="../zodiacs.html" class="btn btn-outline">← Back to Zodiacs</a></div>
     </div>

@@ -58,26 +58,27 @@
     .footer-credit { font-size: 0.9rem; color: #9ca3af; letter-spacing: 1px; }
   </style>
   <link rel="stylesheet" href="/css/nav.css">
+  <link rel="stylesheet" href="/css/brand.css">
 </head>
 <body>
   <header class="navbar">
     <div class="container">
       <a href="/" class="logo">
         <img src="images/logo.png" alt="LuckyXiao" class="logo-img" onerror="this.style.display='none'">
-        <span class="logo-text">✦ LuckyXiao</span>
+        <span class="logo-text">LuckyXiao</span>
       </a>
       <div class="nav-right">
-        <nav class="nav-links">
+        <nav class="nav-links" aria-label="Main navigation">
           <a href="/">Home</a>
           <a href="zodiacs.html">Zodiacs</a>
           <a href="merch.html">Merch</a>
-          <a href="about.html">About</a>
+          <a href="about.html" aria-current="page">About</a>
           <a href="contact.html">Contact</a>
         </nav>
         <div class="lang-switcher">
           <a href="zh/about.html" class="lang-btn">中</a>
           <span class="lang-divider">|</span>
-          <a href="about.html" class="lang-btn active">EN</a>
+          <a href="about.html" class="lang-btn active" aria-current="page">EN</a>
         </div>
       </div>
     </div>
@@ -92,6 +93,10 @@
 
     <section class="about-content">
       <div class="container">
+        <picture class="zodiac-crew-portrait">
+          <source media="(max-width: 620px)" srcset="/images/zodiacs/zodiac-crew-mobile.webp" width="840" height="960">
+          <img src="/images/zodiacs/zodiac-crew.webp" width="1440" height="780" alt="Group portrait of the twelve LuckyXiao zodiac characters, from Rat to Pig" fetchpriority="high">
+        </picture>
         <div class="about-text">
           <h2>Personality · Inclusion · Passion</h2>
           <p>Exploring the youthful attitude and visual interpretation of zodiac signs in contemporary life, rediscovering the world and future with the concept of "BORN TO BE DIFFERENT".</p>

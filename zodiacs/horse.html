@@ -41,27 +41,36 @@
     @media(max-width:768px){.nav-links{gap:1.2rem;flex-wrap:wrap}.detail-content{padding:2rem}}
   </style>
   <link rel="stylesheet" href="/css/nav.css">
+  <link rel="stylesheet" href="/css/brand.css">
 </head>
 <body>
 <header class="navbar">
   <div class="container">
-    <a href="/" class="logo"><img src="../images/logo.png" alt="LuckyXiao" class="logo-img" onerror="this.style.display='none'"><span class="logo-text">✦ LuckyXiao</span></a>
+    <a href="/" class="logo"><img src="../images/logo.png" alt="LuckyXiao" class="logo-img" onerror="this.style.display='none'"><span class="logo-text">LuckyXiao</span></a>
     <div class="nav-right">
-      <nav class="nav-links"><a href="/">Home</a><a href="../zodiacs.html">Zodiacs</a><a href="../merch.html">Merch</a><a href="../about.html">About</a><a href="../contact.html">Contact</a></nav>
-      <div class="lang-switcher"><a href="../zh/zodiacs/horse.html" class="lang-btn">中</a><span class="lang-divider">|</span><a href="horse.html" class="lang-btn active">EN</a></div>
+      <nav class="nav-links" aria-label="Main navigation"><a href="/">Home</a><a href="../zodiacs.html">Zodiacs</a><a href="../merch.html">Merch</a><a href="../about.html">About</a><a href="../contact.html">Contact</a></nav>
+      <div class="lang-switcher"><a href="../zh/zodiacs/horse.html" class="lang-btn">中</a><span class="lang-divider">|</span><a href="horse.html" class="lang-btn active" aria-current="page">EN</a></div>
     </div>
   </div>
 </header>
 <main>
   <section class="detail-page">
     <div class="container">
-      <div class="detail-content">
-        <div class="big-icon"><img src="../images/zodiacs/zodiac-horse.png" alt="Horse"></div>
-        <h1>Horse <span>HORSE</span></h1>
-        <p class="detail-desc">Free & Spirited · Forward</p>
-        <p class="detail-personality">Free and spirited, enthusiastic, pursues freedom.</p>
-        <div class="detail-section"><h2>Zodiac Years</h2><p>1930, 1942, 1954, 1966, 1978, 1990, 2002, 2014, 2026, 2038</p></div>
-        <div class="detail-section"><h2>Gift Ideas</h2><p>Horse zodiac blind box, Horse T-shirt, Horse plush doll — perfect for Chinese New Year and birthdays.</p></div>
+      <div class="detail-content character-detail">
+        <header class="character-heading">
+          <h1>Horse <span>HORSE</span></h1>
+          <p class="detail-desc">Free & Spirited · Forward</p>
+        </header>
+        <figure class="character-stage">
+          <img width="500" height="500" src="../images/zodiacs/zodiac-horse.png" alt="Horse">
+          <figcaption>3D character</figcaption>
+        </figure>
+        <div class="character-profile">
+          <p class="detail-personality">Free and spirited, enthusiastic, pursues freedom.</p>
+          <div class="detail-section"><h2>Zodiac Years</h2><p>1930, 1942, 1954, 1966, 1978, 1990, 2002, 2014, 2026, 2038</p></div>
+          <div class="detail-section"><h2>Gift Ideas</h2><p>Horse zodiac blind box, Horse T-shirt, Horse plush doll — perfect for Chinese New Year and birthdays.</p></div>
+          <figure class="character-original"><img src="/images/zodiacs/2d/horse.jpg" width="296" height="296" alt=""><figcaption>Original 2D artwork</figcaption></figure>
+        </div>
       </div>
       <div class="back-link"><a href="../zodiacs.html" class="btn btn-outline">← Back to Zodiacs</a></div>
     </div>

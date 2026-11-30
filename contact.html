@@ -55,31 +55,31 @@
     .contact-item { display: flex; align-items: center; gap: 1rem; margin-bottom: 0.4rem; }
     .contact-item i { font-size: 1.5rem; color: #e53e3e; width: 2rem; text-align: center; }
     .contact-item span { font-size: 1.1rem; color: #374151; }
-    .social-note { margin-top: 0.5rem; text-align: center; color: #4b5563; }
     .footer { background: #111827; color: #d1d5db; padding: 40px 0; text-align: center; }
     .footer-credit { font-size: 0.9rem; color: #9ca3af; letter-spacing: 1px; }
   </style>
   <link rel="stylesheet" href="/css/nav.css">
+  <link rel="stylesheet" href="/css/brand.css">
 </head>
 <body>
   <header class="navbar">
     <div class="container">
       <a href="/" class="logo">
         <img src="images/logo.png" alt="LuckyXiao" class="logo-img" onerror="this.style.display='none'">
-        <span class="logo-text">✦ LuckyXiao</span>
+        <span class="logo-text">LuckyXiao</span>
       </a>
       <div class="nav-right">
-        <nav class="nav-links">
+        <nav class="nav-links" aria-label="Main navigation">
           <a href="/">Home</a>
           <a href="zodiacs.html">Zodiacs</a>
           <a href="merch.html">Merch</a>
           <a href="about.html">About</a>
-          <a href="contact.html">Contact</a>
+          <a href="contact.html" aria-current="page">Contact</a>
         </nav>
         <div class="lang-switcher">
           <a href="zh/contact.html" class="lang-btn">中</a>
           <span class="lang-divider">|</span>
-          <a href="contact.html" class="lang-btn active">EN</a>
+          <a href="contact.html" class="lang-btn active" aria-current="page">EN</a>
         </div>
       </div>
     </div>
@@ -99,7 +99,10 @@
             <i class="fas fa-envelope"></i>
             <span>hello@luckyxiao.com</span>
           </div>
-          <p class="social-note">Social profiles are not listed on this site.</p>
+          <ul class="social-links" aria-label="Social profiles">
+            <li><a href="https://www.tiktok.com/@lucky.xiao2">TikTok · @lucky.xiao2</a></li>
+            <li><a href="https://www.youtube.com/@luckuyXiao-f5h">YouTube · @luckuyXiao-f5h</a></li>
+          </ul>
         </div>
       </div>
     </section>

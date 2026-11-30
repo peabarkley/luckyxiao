@@ -41,29 +41,38 @@
     @media(max-width:768px){.nav-links{gap:1.2rem;flex-wrap:wrap}.detail-content{padding:2rem}}
   </style>
   <link rel="stylesheet" href="/css/nav.css">
+  <link rel="stylesheet" href="/css/brand.css">
 </head>
 <body>
 <header class="navbar">
   <div class="container">
-    <a href="/zh/" class="logo"><img src="../../images/logo.png" alt="LuckyXiao" class="logo-img" onerror="this.style.display='none'"><span class="logo-text">✦ LuckyXiao<span class="logo-highlight">肖确幸</span></span></a>
+    <a href="/zh/" class="logo"><img src="../../images/logo.png" alt="LuckyXiao" class="logo-img" onerror="this.style.display='none'"><span class="logo-text">肖确幸</span></a>
     <div class="nav-right">
-      <nav class="nav-links"><a href="/zh/">首页</a><a href="../zodiacs.html">十二天团</a><a href="../merch.html">周边产品</a><a href="../about.html">理念</a><a href="../contact.html">联系</a></nav>
-      <div class="lang-switcher"><a href="rooster.html" class="lang-btn active">中</a><span class="lang-divider">|</span><a href="../../zodiacs/rooster.html" class="lang-btn">EN</a></div>
+      <nav class="nav-links" aria-label="主导航"><a href="/zh/">首页</a><a href="../zodiacs.html">十二天团</a><a href="../merch.html">周边产品</a><a href="../about.html">理念</a><a href="../contact.html">联系</a></nav>
+      <div class="lang-switcher"><a href="rooster.html" class="lang-btn active" aria-current="page">中</a><span class="lang-divider">|</span><a href="../../zodiacs/rooster.html" class="lang-btn">EN</a></div>
     </div>
   </div>
 </header>
 <main>
   <section class="detail-page">
     <div class="container">
-      <div class="detail-content">
-        <div class="big-icon"><img src="../../images/zodiacs/zodiac-rooster.png" alt="鸡"></div>
-        <h1>鸡 <span>ROOSTER</span></h1>
-        <p class="detail-desc">自信守时 · 追求完美</p>
-        <p class="detail-personality">自信守时，追求完美，观察力强。</p>
-        <div class="detail-section"><h2>性格特征</h2><p>敏感 · 神经质</p></div>
-        <div class="detail-section"><h2>技能</h2><p>喜爱唱歌，口若悬河；激动的时候鸡冠会一飞冲天。</p></div>
-        <div class="detail-section"><h2>生肖年份</h2><p>1933, 1945, 1957, 1969, 1981, 1993, 2005, 2017, 2029, 2041</p></div>
-        <div class="detail-section"><h2>送礼场景</h2><p>鸡年生肖盲盒、鸡年T恤、鸡年公仔玩偶——新年与生日送礼首选。</p></div>
+      <div class="detail-content character-detail">
+        <header class="character-heading">
+          <h1>鸡 <span>ROOSTER</span></h1>
+          <p class="detail-desc">自信守时 · 追求完美</p>
+        </header>
+        <figure class="character-stage">
+          <img width="500" height="500" src="../../images/zodiacs/zodiac-rooster.png" alt="鸡">
+          <figcaption>3D 形象</figcaption>
+        </figure>
+        <div class="character-profile">
+          <p class="detail-personality">自信守时，追求完美，观察力强。</p>
+          <div class="detail-section"><h2>性格特征</h2><p>敏感 · 神经质</p></div>
+          <div class="detail-section"><h2>技能</h2><p>喜爱唱歌，口若悬河；激动的时候鸡冠会一飞冲天。</p></div>
+          <div class="detail-section"><h2>生肖年份</h2><p>1933, 1945, 1957, 1969, 1981, 1993, 2005, 2017, 2029, 2041</p></div>
+          <div class="detail-section"><h2>送礼场景</h2><p>鸡年生肖盲盒、鸡年T恤、鸡年公仔玩偶——新年与生日送礼首选。</p></div>
+          <figure class="character-original"><img src="/images/zodiacs/2d/rooster.jpg" width="297" height="296" alt=""><figcaption>原版 2D 形象</figcaption></figure>
+        </div>
       </div>
       <div class="back-link"><a href="../zodiacs.html" class="btn btn-outline">← 返回十二天团</a></div>
     </div>
