@@ -327,3 +327,23 @@ a:focus-visible, button:focus-visible {
   font-weight: 800;
   line-height: 1.35;
 }
+
+.social-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: .6rem 1.1rem;
+  margin-top: 1rem;
+  list-style: none;
+}
+
+.social-links a {
+  display: inline-block;
+  padding: .3rem .15rem;
+  font-weight: 750;
+  text-decoration: underline;
+  text-underline-offset: .18em;
+  overflow-wrap: anywhere;
+}
+
+.contact-detail .social-links a { color: var(--red); }
