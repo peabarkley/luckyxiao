@@ -1,6 +1,8 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "redirects": [
+    {"source": "/chinese-new-year-gifts.html", "destination": "/chinese-new-year-gifts", "statusCode": 301},
+    {"source": "/lunar-new-year-gifts.html", "destination": "/lunar-new-year-gifts", "statusCode": 301},
     { "source": "/index.html", "destination": "/", "statusCode": 301 },
     { "source": "/zh/index.html", "destination": "/zh/", "statusCode": 301 },
 
@@ -47,5 +49,9 @@
     { "source": "/zh/merch-detail.html", "has": [{ "type": "query", "key": "id", "value": { "eq": "bag" } }], "destination": "/zh/merch/bag.html", "statusCode": 301 },
     { "source": "/zh/merch-detail.html", "has": [{ "type": "query", "key": "id", "value": { "ninc": ["blindbox", "tshirt", "plush", "bag"] } }], "destination": "/zh/merch.html", "statusCode": 301 },
     { "source": "/zh/merch-detail.html", "missing": [{ "type": "query", "key": "id" }], "destination": "/zh/merch.html", "statusCode": 301 }
+  ],
+  "rewrites": [
+    {"source": "/chinese-new-year-gifts", "destination": "/chinese-new-year-gifts.html"},
+    {"source": "/lunar-new-year-gifts", "destination": "/lunar-new-year-gifts.html"}
   ]
 }
