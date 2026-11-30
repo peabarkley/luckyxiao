@@ -41,14 +41,15 @@
     @media(max-width:768px){.nav-links{gap:1.2rem;flex-wrap:wrap}.detail-content{padding:2rem}}
   </style>
   <link rel="stylesheet" href="/css/nav.css">
+  <link rel="stylesheet" href="/css/brand.css">
 </head>
 <body>
 <header class="navbar">
   <div class="container">
-    <a href="/zh/" class="logo"><img src="../../images/logo.png" alt="LuckyXiao" class="logo-img" onerror="this.style.display='none'"><span class="logo-text">✦ LuckyXiao<span class="logo-highlight">肖确幸</span></span></a>
+    <a href="/zh/" class="logo"><img src="../../images/logo.png" alt="LuckyXiao" class="logo-img" onerror="this.style.display='none'"><span class="logo-text">肖确幸</span></a>
     <div class="nav-right">
-      <nav class="nav-links"><a href="/zh/">首页</a><a href="../zodiacs.html">十二天团</a><a href="../merch.html">周边产品</a><a href="../about.html">理念</a><a href="../contact.html">联系</a></nav>
-      <div class="lang-switcher"><a href="dog.html" class="lang-btn active">中</a><span class="lang-divider">|</span><a href="../../zodiacs/dog.html" class="lang-btn">EN</a></div>
+      <nav class="nav-links" aria-label="主导航"><a href="/zh/">首页</a><a href="../zodiacs.html">十二天团</a><a href="../merch.html">周边产品</a><a href="../about.html">理念</a><a href="../contact.html">联系</a></nav>
+      <div class="lang-switcher"><a href="dog.html" class="lang-btn active" aria-current="page">中</a><span class="lang-divider">|</span><a href="../../zodiacs/dog.html" class="lang-btn">EN</a></div>
     </div>
   </div>
 </header>
@@ -56,7 +57,10 @@
   <section class="detail-page">
     <div class="container">
       <div class="detail-content">
-        <div class="big-icon"><img src="../../images/zodiacs/zodiac-dog.png" alt="狗"></div>
+        <div class="character-art">
+          <figure class="character-original"><div class="big-icon"><img src="../../images/zodiacs/zodiac-dog.png" alt="狗"></div><figcaption>3D 形象</figcaption></figure>
+          <figure class="character-original"><img src="/images/zodiacs/2d/dog.jpg" width="297" height="296" alt=""><figcaption>原版 2D 形象</figcaption></figure>
+        </div>
         <h1>狗 <span>DOG</span></h1>
         <p class="detail-desc">忠诚正直 · 守护陪伴</p>
         <p class="detail-personality">忠诚正直，守护陪伴，正义感强。</p>

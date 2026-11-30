@@ -115,24 +115,25 @@
     @media (max-width: 480px) { .zodiac-grid, .merch-grid { grid-template-columns: 1fr; } }
   </style>
   <link rel="stylesheet" href="/css/nav.css">
+  <link rel="stylesheet" href="/css/brand.css">
 </head>
-<body>
+<body class="home-page">
   <header class="navbar">
     <div class="container">
       <a href="/zh/" class="logo">
         <img src="../images/logo.png" alt="LuckyXiao" class="logo-img" onerror="this.style.display='none'">
-        <span class="logo-text">✦ LuckyXiao<span class="logo-highlight">肖确幸</span></span>
+        <span class="logo-text">肖确幸</span>
       </a>
       <div class="nav-right">
-        <nav class="nav-links">
-          <a href="/zh/">首页</a>
+        <nav class="nav-links" aria-label="主导航">
+          <a href="/zh/" aria-current="page">首页</a>
           <a href="zodiacs.html">十二天团</a>
           <a href="merch.html">周边产品</a>
           <a href="about.html">理念</a>
           <a href="contact.html">联系</a>
         </nav>
         <div class="lang-switcher">
-          <a href="/zh/" class="lang-btn active">中</a>
+          <a href="/zh/" class="lang-btn active" aria-current="page">中</a>
           <span class="lang-divider">|</span>
           <a href="/" class="lang-btn">EN</a>
         </div>
@@ -145,11 +146,9 @@
     <section class="hero" id="hero">
       <div class="container hero-grid">
         <div class="hero-content">
-          <h1>
-            <span class="gradient-text">BORN TO BE DIFFERENT</span><br>
-            <span class="hero-cn">生而不同</span>
-          </h1>
-          <p class="hero-tagline">每个中国人都有自己的属相，十二种生肖，十二个个性迥异的角色。<br>从出生的那一刻，已经刻在基因里面——与生俱来的“生而不同”。</p>
+          <p class="hero-label">肖确幸 · 十二生肖</p>
+          <h1><span class="hero-cn">生而不同</span><span class="hero-motto" lang="en">Born to be different</span></h1>
+          <p class="hero-tagline">十二生肖，十二种鲜明个性。来认识肖确幸的十二天团，找到属于你的生肖角色。</p>
           <div class="hero-btns">
             <a href="zodiacs.html" class="btn btn-primary">探索十二天团 <i class="fas fa-arrow-right"></i></a>
             <a href="about.html" class="btn btn-outline">了解理念</a>
@@ -157,18 +156,10 @@
         </div>
         <div class="hero-visual">
           <div class="hero-ip-grid">
-            <a href="zodiacs/rat.html" class="ip-icon"><img src="../images/zodiacs/zodiac-rat.png" alt="鼠"></a>
-            <a href="zodiacs/ox.html" class="ip-icon"><img src="../images/zodiacs/zodiac-ox.png" alt="牛"></a>
-            <a href="zodiacs/tiger.html" class="ip-icon"><img src="../images/zodiacs/zodiac-tiger.png" alt="虎"></a>
-            <a href="zodiacs/rabbit.html" class="ip-icon"><img src="../images/zodiacs/zodiac-rabbit.png" alt="兔"></a>
-            <a href="zodiacs/dragon.html" class="ip-icon"><img src="../images/zodiacs/zodiac-dragon.png" alt="龙"></a>
-            <a href="zodiacs/snake.html" class="ip-icon"><img src="../images/zodiacs/zodiac-snake.png" alt="蛇"></a>
-            <a href="zodiacs/horse.html" class="ip-icon"><img src="../images/zodiacs/zodiac-horse.png" alt="马"></a>
-            <a href="zodiacs/goat.html" class="ip-icon"><img src="../images/zodiacs/zodiac-goat.png" alt="羊"></a>
-            <a href="zodiacs/monkey.html" class="ip-icon"><img src="../images/zodiacs/zodiac-monkey.png" alt="猴"></a>
-            <a href="zodiacs/rooster.html" class="ip-icon"><img src="../images/zodiacs/zodiac-rooster.png" alt="鸡"></a>
-            <a href="zodiacs/dog.html" class="ip-icon"><img src="../images/zodiacs/zodiac-dog.png" alt="狗"></a>
-            <a href="zodiacs/pig.html" class="ip-icon"><img src="../images/zodiacs/zodiac-pig.png" alt="猪"></a>
+            <a href="zodiacs/horse.html" class="ip-icon"><img src="/images/zodiacs/2d/horse-hero.webp" width="296" height="296" alt=""><span class="ip-name">马</span></a>
+            <a href="zodiacs/tiger.html" class="ip-icon"><img src="/images/zodiacs/2d/tiger-hero.webp" width="296" height="296" alt=""><span class="ip-name">虎</span></a>
+            <a href="zodiacs/rabbit.html" class="ip-icon"><img src="/images/zodiacs/2d/rabbit-hero.webp" width="296" height="296" alt=""><span class="ip-name">兔</span></a>
+            <a href="zodiacs/dragon.html" class="ip-icon"><img src="/images/zodiacs/2d/dragon-hero.webp" width="296" height="296" alt=""><span class="ip-name">龙</span></a>
           </div>
         </div>
       </div>
@@ -201,73 +192,73 @@
         <p class="section-sub">一人·一相·一个性 / ONE PERSON · ONE ZODIAC · ONE PERSONALITY</p>
         <div class="zodiac-grid">
           <a href="zodiacs/rat.html" class="zodiac-card">
-            <div class="card-icon"><img src="../images/zodiacs/zodiac-rat.png" alt="鼠"></div>
+            <div class="card-icon"><img loading="lazy" decoding="async" width="500" height="500" src="../images/zodiacs/zodiac-rat.png" alt="鼠"></div>
             <h3>鼠 <span>RAT</span></h3>
             <p>机智灵敏 · 善于发现</p>
             <div class="card-tag">鼠 · 个性</div>
           </a>
           <a href="zodiacs/ox.html" class="zodiac-card">
-            <div class="card-icon"><img src="../images/zodiacs/zodiac-ox.png" alt="牛"></div>
+            <div class="card-icon"><img loading="lazy" decoding="async" width="500" height="500" src="../images/zodiacs/zodiac-ox.png" alt="牛"></div>
             <h3>牛 <span>OX</span></h3>
             <p>勤勉坚韧 · 脚踏实地</p>
             <div class="card-tag">牛 · 个性</div>
           </a>
           <a href="zodiacs/tiger.html" class="zodiac-card">
-            <div class="card-icon"><img src="../images/zodiacs/zodiac-tiger.png" alt="虎"></div>
+            <div class="card-icon"><img loading="lazy" decoding="async" width="500" height="500" src="../images/zodiacs/zodiac-tiger.png" alt="虎"></div>
             <h3>虎 <span>TIGER</span></h3>
             <p>勇敢无畏 · 王者风范</p>
             <div class="card-tag">虎 · 个性</div>
           </a>
           <a href="zodiacs/rabbit.html" class="zodiac-card">
-            <div class="card-icon"><img src="../images/zodiacs/zodiac-rabbit.png" alt="兔"></div>
+            <div class="card-icon"><img loading="lazy" decoding="async" width="500" height="500" src="../images/zodiacs/zodiac-rabbit.png" alt="兔"></div>
             <h3>兔 <span>RABBIT</span></h3>
             <p>温柔敏捷 · 善解人意</p>
             <div class="card-tag">兔 · 个性</div>
           </a>
           <a href="zodiacs/dragon.html" class="zodiac-card">
-            <div class="card-icon"><img src="../images/zodiacs/zodiac-dragon.png" alt="龙"></div>
+            <div class="card-icon"><img loading="lazy" decoding="async" width="500" height="500" src="../images/zodiacs/zodiac-dragon.png" alt="龙"></div>
             <h3>龙 <span>DRAGON</span></h3>
             <p>气宇轩昂 · 开拓创新</p>
             <div class="card-tag">龙 · 个性</div>
           </a>
           <a href="zodiacs/snake.html" class="zodiac-card">
-            <div class="card-icon"><img src="../images/zodiacs/zodiac-snake.png" alt="蛇"></div>
+            <div class="card-icon"><img loading="lazy" decoding="async" width="500" height="500" src="../images/zodiacs/zodiac-snake.png" alt="蛇"></div>
             <h3>蛇 <span>SNAKE</span></h3>
             <p>智慧神秘 · 深思熟虑</p>
             <div class="card-tag">蛇 · 个性</div>
           </a>
           <a href="zodiacs/horse.html" class="zodiac-card">
-            <div class="card-icon"><img src="../images/zodiacs/zodiac-horse.png" alt="马"></div>
+            <div class="card-icon"><img loading="lazy" decoding="async" width="500" height="500" src="../images/zodiacs/zodiac-horse.png" alt="马"></div>
             <h3>马 <span>HORSE</span></h3>
             <p>自由奔放 · 一往无前</p>
             <div class="card-tag">马 · 个性</div>
           </a>
           <a href="zodiacs/goat.html" class="zodiac-card">
-            <div class="card-icon"><img src="../images/zodiacs/zodiac-goat.png" alt="羊"></div>
+            <div class="card-icon"><img loading="lazy" decoding="async" width="500" height="500" src="../images/zodiacs/zodiac-goat.png" alt="羊"></div>
             <h3>羊 <span>GOAT</span></h3>
             <p>温和善良 · 热爱艺术</p>
             <div class="card-tag">羊 · 个性</div>
           </a>
           <a href="zodiacs/monkey.html" class="zodiac-card">
-            <div class="card-icon"><img src="../images/zodiacs/zodiac-monkey.png" alt="猴"></div>
+            <div class="card-icon"><img loading="lazy" decoding="async" width="500" height="500" src="../images/zodiacs/zodiac-monkey.png" alt="猴"></div>
             <h3>猴 <span>MONKEY</span></h3>
             <p>聪明活泼 · 创意无限</p>
             <div class="card-tag">猴 · 个性</div>
           </a>
           <a href="zodiacs/rooster.html" class="zodiac-card">
-            <div class="card-icon"><img src="../images/zodiacs/zodiac-rooster.png" alt="鸡"></div>
+            <div class="card-icon"><img loading="lazy" decoding="async" width="500" height="500" src="../images/zodiacs/zodiac-rooster.png" alt="鸡"></div>
             <h3>鸡 <span>ROOSTER</span></h3>
             <p>自信守时 · 追求完美</p>
             <div class="card-tag">鸡 · 个性</div>
           </a>
           <a href="zodiacs/dog.html" class="zodiac-card">
-            <div class="card-icon"><img src="../images/zodiacs/zodiac-dog.png" alt="狗"></div>
+            <div class="card-icon"><img loading="lazy" decoding="async" width="500" height="500" src="../images/zodiacs/zodiac-dog.png" alt="狗"></div>
             <h3>狗 <span>DOG</span></h3>
             <p>忠诚正直 · 守护陪伴</p>
             <div class="card-tag">狗 · 个性</div>
           </a>
           <a href="zodiacs/pig.html" class="zodiac-card">
-            <div class="card-icon"><img src="../images/zodiacs/zodiac-pig.png" alt="猪"></div>
+            <div class="card-icon"><img loading="lazy" decoding="async" width="500" height="500" src="../images/zodiacs/zodiac-pig.png" alt="猪"></div>
             <h3>猪 <span>PIG</span></h3>
             <p>豁达乐观 · 享受生活</p>
             <div class="card-tag">猪 · 个性</div>
@@ -284,25 +275,25 @@
         <p class="merch-availability">暂不提供在线购买。</p>
         <div class="merch-grid">
           <a href="merch/blindbox.html" class="merch-card">
-            <div class="merch-icon"><img src="../images/merch/merch-blindbox.jpg" alt="生肖盲盒"></div>
+            <div class="merch-icon"><img loading="lazy" decoding="async" width="500" height="500" src="../images/merch/merch-blindbox.jpg" alt="生肖盲盒"></div>
             <h3>生肖盲盒</h3>
             <div class="merch-price">¥69</div>
             <p class="merch-desc">随机抽取你的守护生肖，每款含隐藏款</p>
           </a>
           <a href="merch/tshirt.html" class="merch-card">
-            <div class="merch-icon"><img src="../images/merch/merch-tshirt.jpg" alt="生肖T恤"></div>
+            <div class="merch-icon"><img loading="lazy" decoding="async" width="500" height="500" src="../images/merch/merch-tshirt.jpg" alt="生肖T恤"></div>
             <h3>生肖T恤</h3>
             <div class="merch-price">¥129</div>
             <p class="merch-desc">纯棉宽松，十二生肖个性印花</p>
           </a>
           <a href="merch/plush.html" class="merch-card">
-            <div class="merch-icon"><img src="../images/merch/merch-plush.jpg" alt="公仔玩偶"></div>
+            <div class="merch-icon"><img loading="lazy" decoding="async" width="500" height="500" src="../images/merch/merch-plush.jpg" alt="公仔玩偶"></div>
             <h3>公仔玩偶</h3>
             <div class="merch-price">¥159</div>
             <p class="merch-desc">25cm柔软公仔，十二款可选</p>
           </a>
           <a href="merch/bag.html" class="merch-card">
-            <div class="merch-icon"><img src="../images/merch/merch-bag.jpg" alt="帆布袋"></div>
+            <div class="merch-icon"><img loading="lazy" decoding="async" width="500" height="500" src="../images/merch/merch-bag.jpg" alt="帆布袋"></div>
             <h3>帆布袋</h3>
             <div class="merch-price">¥79</div>
             <p class="merch-desc">环保帆布，生肖插画图案</p>

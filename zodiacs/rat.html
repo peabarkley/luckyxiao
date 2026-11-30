@@ -48,14 +48,15 @@
     .footer{background:#111827;color:#d1d5db;padding:40px 0;text-align:center}
   </style>
   <link rel="stylesheet" href="/css/nav.css">
+  <link rel="stylesheet" href="/css/brand.css">
 </head>
 <body>
 <header class="navbar">
   <div class="container">
-    <a href="/" class="logo"><img src="../images/logo.png" alt="LuckyXiao" class="logo-img" onerror="this.style.display='none'"><span class="logo-text">✦ LuckyXiao</span></a>
+    <a href="/" class="logo"><img src="../images/logo.png" alt="LuckyXiao" class="logo-img" onerror="this.style.display='none'"><span class="logo-text">LuckyXiao</span></a>
     <div class="nav-right">
-      <nav class="nav-links"><a href="/">Home</a><a href="../zodiacs.html">Zodiacs</a><a href="../merch.html">Merch</a><a href="../about.html">About</a><a href="../contact.html">Contact</a></nav>
-      <div class="lang-switcher"><a href="../zh/zodiacs/rat.html" class="lang-btn">中</a><span class="lang-divider">|</span><a href="rat.html" class="lang-btn active">EN</a></div>
+      <nav class="nav-links" aria-label="Main navigation"><a href="/">Home</a><a href="../zodiacs.html">Zodiacs</a><a href="../merch.html">Merch</a><a href="../about.html">About</a><a href="../contact.html">Contact</a></nav>
+      <div class="lang-switcher"><a href="../zh/zodiacs/rat.html" class="lang-btn">中</a><span class="lang-divider">|</span><a href="rat.html" class="lang-btn active" aria-current="page">EN</a></div>
     </div>
   </div>
 </header>
@@ -63,7 +64,10 @@
   <section class="detail-page">
     <div class="container">
       <div class="detail-content">
-        <div class="big-icon"><img src="../images/zodiacs/zodiac-rat.png" alt="Rat"></div>
+        <div class="character-art">
+          <figure class="character-original"><div class="big-icon"><img src="../images/zodiacs/zodiac-rat.png" alt="Rat"></div><figcaption>3D character</figcaption></figure>
+          <figure class="character-original"><img src="/images/zodiacs/2d/rat.jpg" width="296" height="296" alt=""><figcaption>Original 2D artwork</figcaption></figure>
+        </div>
         <h1>Rat <span>RAT</span></h1>
         <p class="detail-desc">Witty & Alert · Good at discovering</p>
         <p class="detail-personality">Witty and alert, good at discovering opportunities, social butterfly.</p>

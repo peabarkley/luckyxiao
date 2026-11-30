@@ -98,17 +98,18 @@
     @media (max-width: 480px) { .zodiac-grid, .merch-grid { grid-template-columns: 1fr; } }
   </style>
   <link rel="stylesheet" href="/css/nav.css">
+  <link rel="stylesheet" href="/css/brand.css">
 </head>
-<body>
+<body class="home-page">
   <header class="navbar">
     <div class="container">
       <a href="/" class="logo">
         <img src="images/logo.png" alt="LuckyXiao" class="logo-img" onerror="this.style.display='none'">
-        <span class="logo-text">✦ LuckyXiao</span>
+        <span class="logo-text">LuckyXiao</span>
       </a>
       <div class="nav-right">
-        <nav class="nav-links">
-          <a href="/">Home</a>
+        <nav class="nav-links" aria-label="Main navigation">
+          <a href="/" aria-current="page">Home</a>
           <a href="zodiacs.html">Zodiacs</a>
           <a href="merch.html">Merch</a>
           <a href="about.html">About</a>
@@ -117,7 +118,7 @@
         <div class="lang-switcher">
           <a href="/zh/" class="lang-btn">中</a>
           <span class="lang-divider">|</span>
-          <a href="/" class="lang-btn active">EN</a>
+          <a href="/" class="lang-btn active" aria-current="page">EN</a>
         </div>
       </div>
     </div>
@@ -127,11 +128,9 @@
     <section class="hero" id="hero">
       <div class="container hero-grid">
         <div class="hero-content">
-          <h1>
-            <span class="gradient-text">BORN TO BE DIFFERENT</span><br>
-            <span class="hero-cn">Born to be Different</span>
-          </h1>
-          <p class="hero-tagline">Every Chinese has their own zodiac sign, twelve animals, twelve distinct personalities.<br>It's engraved in our genes from birth — the inherent "born to be different".</p>
+          <p class="hero-label">LuckyXiao · Chinese Zodiac</p>
+          <h1>Born to be<br>different<span class="hero-period">.</span></h1>
+          <p class="hero-tagline">Meet the twelve Chinese zodiac characters of LuckyXiao. Each has a personality of its own. Which one is yours?</p>
           <div class="hero-btns">
             <a href="zodiacs.html" class="btn btn-primary">Explore Zodiacs <i class="fas fa-arrow-right"></i></a>
             <a href="about.html" class="btn btn-outline">Learn More</a>
@@ -139,18 +138,10 @@
         </div>
         <div class="hero-visual">
           <div class="hero-ip-grid">
-            <a href="zodiacs/rat.html" class="ip-icon"><img src="images/zodiacs/zodiac-rat.png" alt="Rat"></a>
-            <a href="zodiacs/ox.html" class="ip-icon"><img src="images/zodiacs/zodiac-ox.png" alt="Ox"></a>
-            <a href="zodiacs/tiger.html" class="ip-icon"><img src="images/zodiacs/zodiac-tiger.png" alt="Tiger"></a>
-            <a href="zodiacs/rabbit.html" class="ip-icon"><img src="images/zodiacs/zodiac-rabbit.png" alt="Rabbit"></a>
-            <a href="zodiacs/dragon.html" class="ip-icon"><img src="images/zodiacs/zodiac-dragon.png" alt="Dragon"></a>
-            <a href="zodiacs/snake.html" class="ip-icon"><img src="images/zodiacs/zodiac-snake.png" alt="Snake"></a>
-            <a href="zodiacs/horse.html" class="ip-icon"><img src="images/zodiacs/zodiac-horse.png" alt="Horse"></a>
-            <a href="zodiacs/goat.html" class="ip-icon"><img src="images/zodiacs/zodiac-goat.png" alt="Goat"></a>
-            <a href="zodiacs/monkey.html" class="ip-icon"><img src="images/zodiacs/zodiac-monkey.png" alt="Monkey"></a>
-            <a href="zodiacs/rooster.html" class="ip-icon"><img src="images/zodiacs/zodiac-rooster.png" alt="Rooster"></a>
-            <a href="zodiacs/dog.html" class="ip-icon"><img src="images/zodiacs/zodiac-dog.png" alt="Dog"></a>
-            <a href="zodiacs/pig.html" class="ip-icon"><img src="images/zodiacs/zodiac-pig.png" alt="Pig"></a>
+            <a href="zodiacs/horse.html" class="ip-icon"><img src="/images/zodiacs/2d/horse-hero.webp" width="296" height="296" alt=""><span class="ip-name">Horse</span></a>
+            <a href="zodiacs/tiger.html" class="ip-icon"><img src="/images/zodiacs/2d/tiger-hero.webp" width="296" height="296" alt=""><span class="ip-name">Tiger</span></a>
+            <a href="zodiacs/rabbit.html" class="ip-icon"><img src="/images/zodiacs/2d/rabbit-hero.webp" width="296" height="296" alt=""><span class="ip-name">Rabbit</span></a>
+            <a href="zodiacs/dragon.html" class="ip-icon"><img src="/images/zodiacs/2d/dragon-hero.webp" width="296" height="296" alt=""><span class="ip-name">Dragon</span></a>
           </div>
         </div>
       </div>
@@ -158,7 +149,7 @@
 
     <section class="brand" id="about">
       <div class="container">
-        <h2 class="section-title">Unique Chinese<span class="title-highlight">“Zodiac Crew”</span></h2>
+        <h2 class="section-title">Meet the <span class="title-highlight">Zodiac Crew</span></h2>
         <p class="section-sub">In the multiverse, each of us is a unique existence. Find your hidden true self and unleash your personality.</p>
         <div class="brand-philosophy">
           <div class="philosophy-card">
@@ -181,74 +172,74 @@
         <p class="section-sub">ONE PERSON · ONE ZODIAC · ONE PERSONALITY</p>
         <div class="zodiac-grid">
           <a href="zodiacs/rat.html" class="zodiac-card">
-            <div class="card-icon"><img src="images/zodiacs/zodiac-rat.png" alt="Rat"></div>
-            <h3>Rat <span>RAT</span></h3>
+            <div class="card-icon"><img loading="lazy" decoding="async" width="500" height="500" src="images/zodiacs/zodiac-rat.png" alt="Rat"></div>
+            <h3>Rat</h3>
             <p>Witty & Alert · Good at discovering</p>
             <div class="card-tag">Rat · Personality</div>
           </a>
           <a href="zodiacs/ox.html" class="zodiac-card">
-            <div class="card-icon"><img src="images/zodiacs/zodiac-ox.png" alt="Ox"></div>
-            <h3>Ox <span>OX</span></h3>
+            <div class="card-icon"><img loading="lazy" decoding="async" width="500" height="500" src="images/zodiacs/zodiac-ox.png" alt="Ox"></div>
+            <h3>Ox</h3>
             <p>Diligent & Steadfast · Down-to-earth</p>
             <div class="card-tag">Ox · Personality</div>
           </a>
           <a href="zodiacs/tiger.html" class="zodiac-card">
-            <div class="card-icon"><img src="images/zodiacs/zodiac-tiger.png" alt="Tiger"></div>
-            <h3>Tiger <span>TIGER</span></h3>
+            <div class="card-icon"><img loading="lazy" decoding="async" width="500" height="500" src="images/zodiacs/zodiac-tiger.png" alt="Tiger"></div>
+            <h3>Tiger</h3>
             <p>Brave & Fearless · Kingly</p>
             <div class="card-tag">Tiger · Personality</div>
           </a>
           <a href="zodiacs/rabbit.html" class="zodiac-card">
-            <div class="card-icon"><img src="images/zodiacs/zodiac-rabbit.png" alt="Rabbit"></div>
-            <h3>Rabbit <span>RABBIT</span></h3>
+            <div class="card-icon"><img loading="lazy" decoding="async" width="500" height="500" src="images/zodiacs/zodiac-rabbit.png" alt="Rabbit"></div>
+            <h3>Rabbit</h3>
             <p>Gentle & Agile · Empathetic</p>
             <div class="card-tag">Rabbit · Personality</div>
           </a>
           <a href="zodiacs/dragon.html" class="zodiac-card">
-            <div class="card-icon"><img src="images/zodiacs/zodiac-dragon.png" alt="Dragon"></div>
-            <h3>Dragon <span>DRAGON</span></h3>
+            <div class="card-icon"><img loading="lazy" decoding="async" width="500" height="500" src="images/zodiacs/zodiac-dragon.png" alt="Dragon"></div>
+            <h3>Dragon</h3>
             <p>Majestic & Innovative · Pioneering</p>
             <div class="card-tag">Dragon · Personality</div>
           </a>
           <a href="zodiacs/snake.html" class="zodiac-card">
-            <div class="card-icon"><img src="images/zodiacs/zodiac-snake.png" alt="Snake"></div>
-            <h3>Snake <span>SNAKE</span></h3>
+            <div class="card-icon"><img loading="lazy" decoding="async" width="500" height="500" src="images/zodiacs/zodiac-snake.png" alt="Snake"></div>
+            <h3>Snake</h3>
             <p>Wise & Mysterious · Thoughtful</p>
             <div class="card-tag">Snake · Personality</div>
           </a>
           <a href="zodiacs/horse.html" class="zodiac-card">
-            <div class="card-icon"><img src="images/zodiacs/zodiac-horse.png" alt="Horse"></div>
-            <h3>Horse <span>HORSE</span></h3>
+            <div class="card-icon"><img loading="lazy" decoding="async" width="500" height="500" src="images/zodiacs/zodiac-horse.png" alt="Horse"></div>
+            <h3>Horse</h3>
             <p>Free & Spirited · Forward</p>
             <div class="card-tag">Horse · Personality</div>
           </a>
           <a href="zodiacs/goat.html" class="zodiac-card">
-            <div class="card-icon"><img src="images/zodiacs/zodiac-goat.png" alt="Goat"></div>
-            <h3>Goat <span>GOAT</span></h3>
+            <div class="card-icon"><img loading="lazy" decoding="async" width="500" height="500" src="images/zodiacs/zodiac-goat.png" alt="Goat"></div>
+            <h3>Goat</h3>
             <p>Mild & Kind · Artistic</p>
             <div class="card-tag">Goat · Personality</div>
           </a>
           <a href="zodiacs/monkey.html" class="zodiac-card">
-            <div class="card-icon"><img src="images/zodiacs/zodiac-monkey.png" alt="Monkey"></div>
-            <h3>Monkey <span>MONKEY</span></h3>
+            <div class="card-icon"><img loading="lazy" decoding="async" width="500" height="500" src="images/zodiacs/zodiac-monkey.png" alt="Monkey"></div>
+            <h3>Monkey</h3>
             <p>Clever & Lively · Creative</p>
             <div class="card-tag">Monkey · Personality</div>
           </a>
           <a href="zodiacs/rooster.html" class="zodiac-card">
-            <div class="card-icon"><img src="images/zodiacs/zodiac-rooster.png" alt="Rooster"></div>
-            <h3>Rooster <span>ROOSTER</span></h3>
+            <div class="card-icon"><img loading="lazy" decoding="async" width="500" height="500" src="images/zodiacs/zodiac-rooster.png" alt="Rooster"></div>
+            <h3>Rooster</h3>
             <p>Confident & Punctual · Perfectionist</p>
             <div class="card-tag">Rooster · Personality</div>
           </a>
           <a href="zodiacs/dog.html" class="zodiac-card">
-            <div class="card-icon"><img src="images/zodiacs/zodiac-dog.png" alt="Dog"></div>
-            <h3>Dog <span>DOG</span></h3>
+            <div class="card-icon"><img loading="lazy" decoding="async" width="500" height="500" src="images/zodiacs/zodiac-dog.png" alt="Dog"></div>
+            <h3>Dog</h3>
             <p>Loyal & Upright · Protective</p>
             <div class="card-tag">Dog · Personality</div>
           </a>
           <a href="zodiacs/pig.html" class="zodiac-card">
-            <div class="card-icon"><img src="images/zodiacs/zodiac-pig.png" alt="Pig"></div>
-            <h3>Pig <span>PIG</span></h3>
+            <div class="card-icon"><img loading="lazy" decoding="async" width="500" height="500" src="images/zodiacs/zodiac-pig.png" alt="Pig"></div>
+            <h3>Pig</h3>
             <p>Optimistic & Easygoing · Enjoy life</p>
             <div class="card-tag">Pig · Personality</div>
           </a>
@@ -258,30 +249,30 @@
 
     <section class="merch-list" id="merch">
       <div class="container">
-        <h2 class="section-title">Official<span class="title-highlight">Merch</span></h2>
+        <h2 class="section-title">Official <span class="title-highlight">Merch</span></h2>
         <p class="section-sub">Bring the Zodiac personality home · Official Merchandise</p>
         <p class="merch-availability">Online checkout is not available.</p>
         <div class="merch-grid">
           <a href="merch/blindbox.html" class="merch-card">
-            <div class="merch-icon"><img src="images/merch/merch-blindbox.jpg" alt="Zodiac Blind Box"></div>
+            <div class="merch-icon"><img loading="lazy" decoding="async" width="500" height="500" src="images/merch/merch-blindbox.jpg" alt="Zodiac Blind Box"></div>
             <h3>Zodiac Blind Box</h3>
             <div class="merch-price">$9</div>
             <p class="merch-desc">Randomly draw your guardian zodiac, includes hidden editions</p>
           </a>
           <a href="merch/tshirt.html" class="merch-card">
-            <div class="merch-icon"><img src="images/merch/merch-tshirt.jpg" alt="Zodiac T-shirt"></div>
+            <div class="merch-icon"><img loading="lazy" decoding="async" width="500" height="500" src="images/merch/merch-tshirt.jpg" alt="Zodiac T-shirt"></div>
             <h3>Zodiac T-shirt</h3>
             <div class="merch-price">$19</div>
             <p class="merch-desc">Cotton, 12 zodiac personality prints</p>
           </a>
           <a href="merch/plush.html" class="merch-card">
-            <div class="merch-icon"><img src="images/merch/merch-plush.jpg" alt="Plush Doll"></div>
+            <div class="merch-icon"><img loading="lazy" decoding="async" width="500" height="500" src="images/merch/merch-plush.jpg" alt="Plush Doll"></div>
             <h3>Plush Doll</h3>
             <div class="merch-price">$24</div>
             <p class="merch-desc">25cm soft doll, 12 styles available</p>
           </a>
           <a href="merch/bag.html" class="merch-card">
-            <div class="merch-icon"><img src="images/merch/merch-bag.jpg" alt="Canvas Bag"></div>
+            <div class="merch-icon"><img loading="lazy" decoding="async" width="500" height="500" src="images/merch/merch-bag.jpg" alt="Canvas Bag"></div>
             <h3>Canvas Bag</h3>
             <div class="merch-price">$12</div>
             <p class="merch-desc">Eco-friendly canvas, zodiac illustration pattern</p>
