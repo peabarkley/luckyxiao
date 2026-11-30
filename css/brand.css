@@ -107,6 +107,7 @@ a:focus-visible, button:focus-visible {
 }
 
 .home-page .ip-icon {
+  position: relative;
   aspect-ratio: 1.18;
   border: 0;
   border-radius: 0;
@@ -312,8 +313,6 @@ a:focus-visible, button:focus-visible {
   .btn, .ip-icon, .ip-icon img, .zodiac-card, .merch-card { transition: none; }
   .zodiac-card:hover, .merch-card:hover, .home-page .ip-icon:hover img { transform: none; }
 }
-
-.home-page .ip-icon { position: relative; }
 
 .ip-name {
   position: absolute;
