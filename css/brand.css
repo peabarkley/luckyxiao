@@ -436,3 +436,18 @@ a:focus-visible, button:focus-visible {
 }
 
 .contact-detail .social-links a { color: var(--red); }
+
+.zodiac-crew-portrait {
+  display: block;
+  margin: 0 auto clamp(30px, 5vw, 62px);
+  overflow: hidden;
+  border: var(--stroke);
+  border-radius: 12px;
+  box-shadow: 6px 6px 0 var(--ink);
+}
+
+.zodiac-crew-portrait img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
