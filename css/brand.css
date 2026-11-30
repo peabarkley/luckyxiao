@@ -451,3 +451,56 @@ a:focus-visible, button:focus-visible {
   width: 100%;
   height: auto;
 }
+
+.zodiac-reading {
+  max-width: 900px;
+  margin: clamp(32px, 7vw, 70px) auto 0;
+  display: grid;
+  gap: 16px;
+}
+
+.zodiac-editorial {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: clamp(16px, 4vw, 40px);
+}
+
+.zodiac-editorial h2, .seasonal-guide h2 {
+  font-size: clamp(1.35rem, 3.5vw, 2rem);
+  line-height: 1.2;
+  margin-bottom: .75rem;
+}
+
+.zodiac-editorial p + p { margin-top: .75rem; }
+
+.zodiac-editorial a, .seasonal-guide a:not(.merch-card), .seasonal-guide-links a {
+  color: var(--red);
+  text-decoration: underline;
+  text-underline-offset: .16em;
+}
+
+.zodiac-birthdays { padding-left: 1.3rem; margin-block: 1rem; }
+.zodiac-birthdays li + li { margin-top: .65rem; }
+
+.seasonal-guide {
+  max-width: 1050px;
+  display: grid;
+  gap: 1.6rem;
+  padding-block: clamp(28px, 6vw, 72px);
+}
+
+.seasonal-products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 195px), 1fr));
+  gap: 16px;
+  margin-top: 1rem;
+  list-style: none;
+}
+
+.seasonal-products .merch-card { height: 100%; gap: .6rem; }
+.seasonal-products img { width: 100%; height: auto; border-radius: 7px; }
+.seasonal-guide-links { margin-top: 1rem; text-align: center; }
+
+.purchase-inquiry { margin: 1rem auto 0; text-align: center; }
+.purchase-inquiry .btn { margin-top: .65rem; }
